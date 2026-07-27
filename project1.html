@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>University Registration Form</h1>
+    <p>Please fill out the form below to register.</p>
+    <hr>
+    <h2>Personal Details</h2>
+    <form>
+        <label for=" First name"> First name:</label>
+        <input type="text" name="userfirstname" id="First name" placeholder="e.g: arjun" required>
+        <br><br>
+        <label for=" Last name"> Last name:</label>
+        <input type="text" name="userLastname" id="Last name" placeholder="e.g: sharma">
+        <br><br>
+        <label for=" DOB"> Date of birth:</label>
+        <input type="date" name="userdateofbirth" id="DOB" >
+        <br><br>
+        <h3>Choose your gender</h3>
+        <!-- radio button -->
+         <label for="Male">Male</label>
+         <input type="radio" name="gender" id="Male" value="Male">
+
+         <label for="Female">Female</label>
+         <input type="radio" name="gender" id="Female" value="Female">
+         <!-- value esiliye dete hai taki backend me pta chle ki ye female hai agr 
+          value nhi diya to gender me sirf ON likha hua aayega -->
+    
+         <label for="other">Other</label>
+         <input type="radio" name="gender" id="other" value="other">
+    
+         <br><br>
+
+         <h4>Upload your photo</h4>
+         <input type="file" name="file">
+         <hr>
+         <h2>Contact Information</h2>
+         <label for="email"> Email Address :</label>
+         <input type="email" name="email" id="email">
+         <br><br>
+         <label for="phone"> Email Address :</label>
+         <input type="tel" name="phone" id="phone">
+         <br><br>
+         <label for="Address"> Mailing Address</label>
+         <br>
+         <textarea  name="Address" id="Adress" row="20" cols="20"></textarea>
+         <hr>
+         <h2>Academic Information</h2>
+         <label for="course"> select your course:</label>
+         <select name="course" id="course">
+            <option  value="CSE"> CSE </option>
+            <option value="ME"> ME </option>
+            <option value="CE"> CE </option>
+            <option value="DS"> DS </option>
+            
+         </select>
+         <br>
+         <h4>ExtraCurricular Interest</h4>
+         <label for="sports" > sports</label>
+          <input type="checkbox" name="interest" id="sports" value="sports">
+          <br><br>
+
+          <label for="Arts" >Arts </label>
+          <input type="checkbox" name="interest" id="Arts" value="Arts">
+          <br><br>
+
+        <label for="Technologies" >Technologies clubs </label>
+          <input type="checkbox" name="interest" id="Technologies" value="Technologies clubs">
+          <br><br>
+          <label for="Volunteering" > Volunteering </label>
+          <input type="checkbox" name="interest" id="Volunteering" value="Volunteering">
+          <br><br>
+          <hr>
+          <h2>Create Your Account</h2>
+          <label for="password"> Creat a Password</label>
+          <input type="password" name="password" id="password">
+        <br><br>
+
+         <label for="Security"> Security Questions:</label>
+         <select name="Security" id="Security">
+            <option  value="what is your name"> what is your name </option>
+            <option value="what's your favourite colour">what's your favourite colour </option>
+            <option value="what's your favourite place"> what's your favourite place</option>
+            <option value="what's your favourite animal"> what's your favourite animal</option>
+            
+         </select>
+         <br><br>
+
+        <label for="security"> Security Answer</label>
+        <input type="text" name="security" id="security">
+        <br><br>
+
+    
+
+         <button type="submit"> Register</button>
+         
+         <button type="reset"> Clear form </form></button>
+
+
+
+
+
+    </form>
+
+    
+</body>
+</html>
